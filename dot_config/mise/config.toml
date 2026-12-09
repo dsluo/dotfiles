@@ -17,7 +17,7 @@ node = "lts"
 opencode = "latest"
 pipx = "latest"
 "pipx:hf" = "latest"
-"pipx:ipython" = "latest"
+"pipx:ipython" = { version = "latest", uvx_args = "--python 3.13" }
 python = "latest"
 rust = "latest"
 "aqua:smol-machines/smolvm" = "latest"
@@ -76,9 +76,11 @@ shell_out = true
 "brew:e2fsprogs" = "latest"
 # Ruby 3+ lets mise read cask definitions from third-party taps
 "brew:ruby" = "latest"
+"brew:smartmontools" = "latest"
 
 # Password manager that keeps all passwords secure behind one password
 "brew-cask:1password" = "latest"
+"brew-cask:fastmail" = "latest"
 # Anthropic's official Claude AI desktop app
 "brew-cask:claude" = "latest"
 # Voice and text chat software
